@@ -34,19 +34,54 @@ public class easy_questions {
         // }
 
         /*Print some of all even and odd number using loops */
-        int n = 10;
-        int oddSum = 0;
-        int evenSum = 0;
-        for (int i = 1;i<=n;i++){
-             if(i%2==0){
-                evenSum+=i;
-             }
-             else{
-                oddSum+=i;
-             }
-         }  
-        System.out.println("The even number of total sum is "+evenSum);
-        System.out.println("The odd number of total sum is "+oddSum);
+        // int n = 10;
+        // int oddSum = 0;
+        // int evenSum = 0;
+        // for (int i = 1;i<=n;i++){
+        //      if(i%2==0){
+        //         evenSum+=i;
+        //      }
+        //      else{
+        //         oddSum+=i;
+        //      }
+        //  }  
+        // System.out.println("The even number of total sum is "+evenSum);
+        // System.out.println("The odd number of total sum is "+oddSum);
+
+        /*Check number is prime or not */
+
+        // int n  = 11;
+        // boolean isPrime = true;
+        // if(n <= 1){
+        //     isPrime = false;
+        // }
+        // else{
+        // for(int i = 2;i<n;i++){
+        //     if(n%i==0){
+        //         isPrime = false;
+        //         break;
+        //     }
+        // }
+        // System.out.print(isPrime);
+        // }
+
+        /*print prime number from 0 to n */
+        
+    //     int n = 50;
+        
+    //     for(int i=2;i<=n;i++){
+    //         if(isPrime(i)){
+    //             System.out.print(i+" ");
+    //         }
+    //     }
+        
+    // }
+    // public static boolean isPrime(int num){
+    //     if (num <= 1) return false; 
+    //     for (int i = 2; i <= Math.sqrt(num); i++) {
+    //         if (num % i == 0) return false;
+    //     }
+    //     return true;
 
         
 
